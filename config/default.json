@@ -71,6 +71,12 @@
         "label": "Projects",
         "links": [
           {
+            "link": "https://karantrehan3.github.io/lan-chat/?ref=portfolio",
+            "label": "LAN Chat",
+            "iconSource": "/assets/icons/lan-chat.webp",
+            "iconAlt": "LAN Chat icon"
+          },
+          {
             "link": "https://karantrehan3.github.io/kiln/?ref=portfolio",
             "label": "Kiln",
             "iconSource": "/assets/icons/kiln.webp",
@@ -622,6 +628,32 @@
     },
 
     "CARDS": [
+      {
+        "imageSource": "/assets/projects/8.webp",
+        "imageAlt": "LAN Chat project logo",
+        "title": "LAN Chat",
+        "link": "https://karantrehan3.github.io/lan-chat/?ref=portfolio",
+        "links": [
+          {
+            "title": "Landing Page",
+            "link": "https://karantrehan3.github.io/lan-chat/?ref=portfolio"
+          },
+          {
+            "title": "GitHub",
+            "link": "https://github.com/karantrehan3/lan-chat",
+            "newTab": true
+          }
+        ],
+        "description": "**LAN Chat** is a zero-dependency chat for every device on the same Wi-Fi. One command on the host prints a link and an access code; every other laptop or phone just opens the link in a browser. Messages support Markdown with highlighted, copyable code blocks, any file can be dragged, pasted or attached, and each person gets their own colour. It is locked down by default with access-code sessions, a nonce-based CSP, CSRF and DNS-rebinding guards, rate limits and download-only file serving.",
+        "tagline": "AirDrop for text and files on any OS: one command, one link, nothing to install on the other devices.",
+        "highlights": [
+          "Live messages over Server-Sent Events with Markdown and copyable code blocks",
+          "Send any file by drag and drop, paste or attach; images preview inline",
+          "Access-code sessions, strict CSP, CSRF and DNS-rebinding protection",
+          "Zero dependencies: Node built-ins and a single HTML page"
+        ],
+        "techStack": ["Node.js", "JavaScript", "HTML", "CSS"]
+      },
       {
         "imageSource": "/assets/projects/7.webp",
         "imageAlt": "Kiln project logo",
