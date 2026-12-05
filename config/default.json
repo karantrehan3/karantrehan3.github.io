@@ -732,14 +732,22 @@
         "imageAlt": "Run AWS Locally (Docker-Localstack) project screenshot",
         "title": "Run AWS Locally (Docker-Localstack)",
         "link": "https://karantrehan3.github.io/docker-localstack/?ref=portfolio",
-        "description": "**Run AWS Locally (Docker-Localstack)** is a project that simplifies your local development by emulating AWS cloud services using Localstack within Docker. This setup enables seamless testing and development of AWS-dependent applications locally, supporting S3 and SQS as of now, and ensuring faster feedback loops without incurring cloud costs.",
-        "tagline": "Emulates AWS services locally with LocalStack in Docker, so you can build and test without the cloud.",
+        "description": "**Run AWS Locally (Docker-Localstack)** boots S3, SQS, SNS, DynamoDB and Secrets Manager on your laptop with LocalStack in Docker. Name your buckets, queues, topics, tables and secrets in one `.env` file and they are created on startup, with SNS topics wired into SQS queues. It pins the last free LocalStack image so it runs with no account, and switches to the current image with an auth token.",
+        "tagline": "AWS in a box: one command and your buckets, queues, topics, tables and secrets already exist.",
         "highlights": [
-          "Develop and test AWS-dependent apps entirely on your machine",
-          "Supports S3 and SQS today",
-          "Faster feedback loops, with no cloud costs during development"
+          "S3, SQS, SNS, DynamoDB and Secrets Manager on localhost:4566",
+          "Resources declared as lists in one .env file, created on boot",
+          "Healthcheck turns healthy only after provisioning, so CI can wait on it",
+          "No AWS account or bill; runs offline"
         ],
-        "techStack": ["Docker", "LocalStack", "AWS S3", "AWS SQS"]
+        "techStack": [
+          "Docker",
+          "LocalStack",
+          "AWS S3",
+          "AWS SQS",
+          "AWS SNS",
+          "DynamoDB"
+        ]
       },
       {
         "imageSource": "/assets/projects/1.webp",
