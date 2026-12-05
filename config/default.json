@@ -633,17 +633,6 @@
         "imageAlt": "Tether project logo",
         "title": "Tether",
         "link": "https://karantrehan3.github.io/tether/?ref=portfolio",
-        "links": [
-          {
-            "title": "Landing Page",
-            "link": "https://karantrehan3.github.io/tether/?ref=portfolio"
-          },
-          {
-            "title": "GitHub",
-            "link": "https://github.com/karantrehan3/tether",
-            "newTab": true
-          }
-        ],
         "description": "**Tether** is a zero-dependency chat and file-sharing app for every device on the same Wi-Fi. One command on the host prints a link and an access code; every other laptop or phone just opens the link in a browser. Messages support Markdown with highlighted, copyable code blocks, and each person gets their own colour. Files of any size stream straight from the sender's browser to whoever downloads them, so nothing is stored on the host. It is locked down by default with access-code sessions, a strict same-origin CSP, CSRF and DNS-rebinding guards and rate limits.",
         "tagline": "AirDrop for text and files on any OS: one command, one link, nothing to install on the other devices.",
         "highlights": [
@@ -686,13 +675,13 @@
         "imageAlt": "Snap It app icon",
         "title": "Snap It",
         "link": "https://karantrehan3.github.io/snapit/?ref=portfolio",
-        "description": "**Snap It** is a local-only screenshot and screen-recording tool for QA, built with Electron. It does Lightshot-style region capture with on-image annotation (shapes, arrows, pen, undo/redo), one-key screen recording to native MP4 with region and audio options, and lives in the macOS menu bar behind global hotkeys — all without anything leaving your machine.",
-        "tagline": "A local-only screenshot and screen-recording tool for QA that lives in the macOS menu bar.",
+        "description": "**Snap It** is a local-only capture app for QA, built with Electron. It takes annotated screenshots, records the screen to MP4 or GIF behind global hotkeys, and captures a web app end to end in Chrome: the console, the network and every click. Every capture lands in one library and becomes a report you can share, and a local MCP server lets Claude Code read them. Nothing leaves your machine.",
+        "tagline": "A local-only QA app for screenshots, recordings and full web-app captures, shared as bug reports.",
         "highlights": [
-          "Lightshot-style region capture with on-image annotation: shapes, arrows, pen, undo/redo",
-          "One-key screen recording to native MP4, with region selection and audio options",
-          "Triggered from anywhere with global hotkeys",
-          "Runs fully on your machine; nothing is uploaded"
+          "Annotated screenshots with shapes, text and redaction, and one-key MP4 or GIF recording",
+          "Web-app capture: console, network, every click and a Playwright skeleton of the session",
+          "A library of every capture, with bug-style reports you can share as one file",
+          "Claude Code tools over a local, token-gated MCP server; nothing is uploaded"
         ],
         "techStack": ["Electron", "TypeScript", "React", "Konva"]
       },
@@ -760,10 +749,10 @@
         "description": "**Gesture-Controlled Interactive Gaming** is an innovative computer vision project enabling hand gestures to control a game. Map gestures to W, A, S, D keys for a dynamic, hands-free gaming experience.",
         "tagline": "A computer-vision project that lets you control a game with hand gestures instead of the keyboard.",
         "highlights": [
-          "Recognises hand gestures using MediaPipe and OpenCV",
-          "Maps gestures to the W, A, S and D keys for hands-free play"
+          "Tracks your hand with OpenCV: an HSV skin mask, its convex hull and extreme points",
+          "Tilt to steer, thumb and pinky out to accelerate, a fist to brake: W, A, S and D"
         ],
-        "techStack": ["Python", "OpenCV", "MediaPipe", "Computer Vision"]
+        "techStack": ["Python", "OpenCV", "Computer Vision"]
       }
     ]
   },
